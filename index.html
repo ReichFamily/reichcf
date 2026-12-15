@@ -15,6 +15,8 @@
   <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
   <meta name="msapplication-TileColor" content="#da532c">
   <meta name="theme-color" content="#ffffff">
+  <link href="video-js.css" rel="stylesheet" />
+  <link href="videojs-forest-theme.css" rel="stylesheet" />
 
   <!--Robots.txt is set to block Twitter, Facebook, Google, etc. Reset it if you want previews below to work.-->
 	
@@ -206,6 +208,10 @@ element.style {
   #myVideo {
     width: 100%;
 }
+.video-js .vjs-control-bar {
+  display: none !important;
+}
+
   </style>
 </head>
 <body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="50">
@@ -325,7 +331,8 @@ element.style {
         </div>
       </div>
       <div style="text-align:center;">
-  <video poster="images/posterclip1.png" autoplay loop muted id="myVideo">
+
+<video id="my-video" style="outline:1px solid #555;outline-offset:0px;border-radius:6px;" class="video-js vjs-theme-forest vjs-no-video vjs-fluid video vjs-16-9 vjs-ended videomargin" poster="images/posterclip1.png" controls preload="none" width= "100%" height="100%" data-setup="{}">
   <source src="https://www.dropbox.com/s/fdpzysce83oi24b/goebbelschildrenclip1.mp4?raw=1" type="video/mp4">
   Your browser does not support HTML5 video.
 </video>
@@ -384,6 +391,38 @@ $(document).ready(function(){
   });
 })
 </script>
+
+<!--VIDEO JS-->
+
+<script src="video.min.js"></script>
+
+<!--Makes video return to poster after video plays. Must be in body - not in head.-->
+<script>
+var video = document.querySelector('video');       
+video.addEventListener('ended', function() {
+  video.load();     
+});
+</script>
+
+<!--VIDEO JS END-->
+
+<!-- Default Statcounter code for Reich CF https://reich.cf
+-->
+<script type="text/javascript">
+var sc_project=13336716; 
+var sc_invisible=1; 
+var sc_security="3ff53c5b"; 
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="https://c.statcounter.com/13336716/0/3ff53c5b/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
 
 </body>
 </html>
