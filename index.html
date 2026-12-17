@@ -406,6 +406,64 @@ video.addEventListener('ended', function() {
 
 <!--VIDEO JS END-->
 
+<script>
+(function() {
+  const collector = 'https://stats.reich.cf';
+    const pageId = 'p1001'; 
+  const url = location.pathname + location.search + location.hash;
+  const hash = location.hash;
+
+  let ref = document.referrer;
+  const lastPage = localStorage.getItem('last_page');
+  if (!ref && lastPage) ref = lastPage;
+  localStorage.setItem('last_page', location.pathname + location.search);
+
+  let sid = localStorage.getItem('sid');
+  if (!sid) {
+    sid = 's_' + Math.random().toString(36).slice(2, 12);
+    localStorage.setItem('sid', sid);
+  }
+
+  // Get device model - works in ALL browsers
+  let deviceModel = null;
+  const ua = navigator.userAgent;
+  
+  // Method 1: Extract from UA directly
+  const androidMatch = ua.match(/; (.*?) Build\//);
+  if (androidMatch) deviceModel = androidMatch[1];
+  
+  // Method 2: iPhone models
+  const iPhoneMatch = ua.match(/iPhone(\d+,\d+)/);
+  if (iPhoneMatch) deviceModel = 'iPhone ' + iPhoneMatch[1].replace(',', '/');
+  
+  // Method 3: iPad models
+  const iPadMatch = ua.match(/iPad(\d+,\d+)/);
+  if (iPadMatch) deviceModel = 'iPad ' + iPadMatch[1].replace(',', '/');
+
+  const payload = {
+    page: pageId,
+    u: url,
+    hash: hash,
+    sid: sid,
+    r: ref,
+    screen: {
+      width: window.screen.width,
+      height: window.screen.height,
+      orientation: screen.orientation ? screen.orientation.type : null
+    },
+    device_model: deviceModel,
+    ua_full: ua
+  };
+
+  fetch(collector, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+    keepalive: true
+  }).catch(err => console.error("Collector error:", err));
+})();
+</script>
+
 <!-- Default Statcounter code for Reich CF https://reich.cf
 -->
 <script type="text/javascript">
