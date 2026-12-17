@@ -52,7 +52,16 @@ border-radius:12px;
 margin:auto;
 }
 .title {
-padding:0px 0px 5px;
+font-family:ITCEDSCR;
+font-size:2.3rem;
+text-align:center;
+line-height:1;
+}
+.subtitle {
+font-family:Montserrat-LightItalic;
+font-size:0.82rem;
+margin:-6px auto 6px;
+text-align:center;
 }
 .reichheader {
 display:flex;
@@ -481,8 +490,16 @@ display:block;
 display:none;
 }
 .title {
-display:block;
-padding:0px 0px 5px;
+font-family:ITCEDSCR;
+font-size:2.6rem;
+text-align:center;
+line-height:1;
+}
+.subtitle {
+font-family:Montserrat-LightItalic;
+font-size:0.86rem;
+margin:-3px auto 0px;
+text-align:center;
 }
 .photolayout {
 display:flex;
@@ -1047,8 +1064,16 @@ display:none;
 display:none;
 }
 .title {
-display:block;
-padding:0px 0px 5px;
+font-family:ITCEDSCR;
+font-size:2.75rem;
+text-align:center;
+line-height:1;
+}
+.subtitle {
+font-family:Montserrat-LightItalic;
+font-size:0.90rem;
+margin:-3px auto 0px;
+text-align:center;
 }
 .photolayout {
 display:flex;
