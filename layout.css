@@ -352,7 +352,7 @@ padding:6px 0px 6px;
 line-height:1.6;
 }
 figcaption {
-font-family:Montserrat-ThinItalic;
+font-family:OpenSans-Italic;
 font-size:0.85rem;
 text-align:justify;
 line-height:1.6;
@@ -659,8 +659,8 @@ padding:5px 0px 5px;
 line-height:1.6;
 }
 figcaption {
-font-family:Montserrat-ThinItalic;
-font-size: 0.95rem;
+font-family:OpenSans-Italic;
+font-size: 1.0rem;
 text-align:justify;
 line-height:1.6;
 padding-top:10px;
@@ -1224,9 +1224,9 @@ padding:5px 0px 5px;
 line-height:1.6;
 }
 figcaption {
-font-family:Montserrat-ThinItalic;
+font-family:OpenSans-Italic;
 text-align:justify;
-font-size: 0.95rem;
+font-size: 1.0rem;
 line-height:1.6;
 padding-top:10px;
 margin-bottom:2px;
