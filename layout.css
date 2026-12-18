@@ -188,6 +188,10 @@ font-family:Cinzel-Regular;
 font-size:22px;
 text-align:center;
 }
+.video-js {
+  border-radius: 0px;
+  overflow: hidden;
+}
 .photolayout {
 display:flex;
 flex-wrap:wrap;
@@ -500,6 +504,10 @@ font-family:Montserrat-LightItalic;
 font-size:0.86rem;
 margin:-3px auto 0px;
 text-align:center;
+}
+.video-js {
+  border-radius: 12px;
+  overflow: hidden;
 }
 .photolayout {
 display:flex;
@@ -1074,6 +1082,10 @@ font-family:Montserrat-LightItalic;
 font-size:0.90rem;
 margin:-3px auto 0px;
 text-align:center;
+}
+.video-js {
+  border-radius: 12px;
+  overflow: hidden;
 }
 .photolayout {
 display:flex;
