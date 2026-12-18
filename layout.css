@@ -191,7 +191,7 @@ text-align:center;
 .photolayout {
 display:flex;
 flex-wrap:wrap;
-border:1px solid #555;
+border:1px solid #888;
 border-radius:6px;
 background-position:center;
 background-size:cover;
@@ -504,7 +504,7 @@ text-align:center;
 .photolayout {
 display:flex;
 flex-wrap:wrap;
-border:1px solid #555;
+border:1px solid #888;
 border-radius:12px;
 background-position:center;
 background-size:cover;
@@ -1078,7 +1078,7 @@ text-align:center;
 .photolayout {
 display:flex;
 flex-wrap:wrap;
-border:1px solid #555;
+border:1px solid #888;
 border-radius:12px;
 }
 .border-radius-top-left {
