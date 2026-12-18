@@ -63,6 +63,16 @@ font-size:0.82rem;
 margin:-6px auto 6px;
 text-align:center;
 }
+.articleheadings {
+font-size:0.9rem;
+text-align:center;
+font-weight:bold;
+}
+.articlesubheadings {
+font-size:0.95rem;
+text-align:center;
+margin:-15px auto -5px;
+}
 .reichheader {
 display:flex;
 margin: 3px 0px 9px;
@@ -312,10 +322,10 @@ padding:0px;
 font-size:25px;
 }
 .toptitle {
-font-family:Cinzel-Regular;
+font-family:TrajanPro3-Regular;
 font-size:1.0rem;
 text-align:center;
-margin:20px auto 0px;
+margin:0px auto 0px;
 }
 .toptitlefacade {
 font-family:Cinzel-Regular;
@@ -505,6 +515,16 @@ font-size:0.86rem;
 margin:-3px auto 0px;
 text-align:center;
 }
+.articleheadings {
+font-size:1.0rem;
+text-align:center;
+font-weight:bold;
+}
+.articlesubheadings {
+font-size:0.95rem;
+text-align:center;
+margin:-15px auto -5px;
+}
 .video-js {
   border-radius: 12px;
   overflow: hidden;
@@ -623,11 +643,11 @@ margin:0px auto 15px;
 padding:6px;
 }
 .toptitle {
-font-family:Cinzel-Regular;
+font-family:TrajanPro3-Regular;
 font-size:1.1rem;
 text-align:center;
-margin:20px auto 0px;
-}
+margin:0px auto 0px;
+} 
 .toptitlefacade {
 font-family:Cinzel-Regular;
 font-size:1.1rem;
@@ -1028,7 +1048,7 @@ float:left;
 margin-right:15px;
 }
 .toptitle {
-font-family:Cinzel-Regular;
+font-family:TrajanPro3-Regular;
 font-size:1.1rem;
 text-align:center;
 margin:0px auto 0px;
@@ -1082,6 +1102,16 @@ font-family:Montserrat-LightItalic;
 font-size:0.90rem;
 margin:-3px auto 0px;
 text-align:center;
+}
+.articleheadings {
+font-size:1.0rem;
+text-align:center;
+font-weight:bold;
+}
+.articlesubheadings {
+font-size:0.95rem;
+text-align:center;
+margin:-15px auto -5px;
 }
 .video-js {
   border-radius: 12px;
@@ -1196,7 +1226,7 @@ margin:0px auto 15px;
 padding: 15px;
 }
 .toptitle {
-font-family:Cinzel-Regular;
+font-family:TrajanPro3-Regular;
 font-size:1.1rem;
 text-align:center;
 margin:0px auto 0px;
