@@ -26,6 +26,7 @@
 <link rel="preload" href="fonts/Montserrat-Light.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="fonts/Montserrat-LightItalic.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="fonts/Montserrat-ThinItalic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/PARCHM.TTF" as="font" type="font/ttf" crossorigin>
 
   <!--Robots.txt is set to block Twitter, Facebook, Google, etc. Reset it if you want previews below to work.-->
 	
@@ -90,6 +91,16 @@
 @font-face {
   font-family:Montserrat-LightItalic;
   src: url(fonts/Montserrat-LightItalic.ttf);
+  font-display: block;
+}
+@font-face {
+  font-family:Montserrat-ExtraLightItalic;
+  src: url(fonts/Montserrat-ExtraLightItalic.ttf);
+  font-display: block;
+}
+@font-face {
+  font-family:PARCHM;
+  src: url(fonts/PARCHM.TTF);
   font-display: block;
 }
   body {
@@ -237,23 +248,6 @@ element.style {
   .dropdown-menu li a:hover {
     background-color: red !important;
   }
-  footer {
-	background-color: #2d2d30;
-	color: #f5f5f5;
-	padding-top: 20px;
-	padding-right: 20px;
-	padding-left: 20px;
-	padding-bottom: 20px;
-  }
-  footer a {
-    color: #f5f5f5;
-	padding-top: 20px;
-	  padding-bottom: 20px;
-  }
-  footer a:hover {
-    color: #777;
-    text-decoration: none;
-  }  
   .form-control {
     border-radius: 0;
   }
@@ -490,8 +484,11 @@ element.style {
 <img src="images/dresden.jpg" class="img-responsive" style="width:100%" alt="Dresden">
 
 <!-- Footer -->
-<div style="padding:26px;" class="text-center">
-  <p>Reich.cf<br><a href="mailto:contact@reich.cf" style="text-decoration:none;color:#fff;">contact@reich.cf</a><br>Copyright © 2026 - All Rights Reserved</p>
+
+<div style="padding:26px 0px 26px 0px;" class="text-center bg-1">
+<p class="footertitle">Reich.cf</p>
+<p class="footeremail"><a href="mailto:contact@reich.cf"><b>contact@reich.cf</b></a></p>
+<p class="footercopyright">Copyright 2026 All Rights Reserved</p>
 </div>
 
 <script>

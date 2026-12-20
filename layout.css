@@ -134,33 +134,29 @@ display:block;
 margin:auto;
 }
 .footertitle {
-font-family:ITCEDSCR;
-font-size:2.1rem;
+font-family:PARCHM;
+color:#FFFFFF;
+font-size:4.0rem;
 text-align:center;
-margin:auto;
-}
-.footerresearch {
-font-family:Montserrat-LightItalic;
-font-size:0.86rem;
-font-weight:bold;
-text-align:center;
-margin:-4px auto 6px;
+margin:-30px auto -28px;
 }
 .footeremail {
-font-family:Montserrat-LightItalic;
-font-size:0.86rem;
-font-weight:bold;
+font-family:Montserrat-ExtraLightItalic;
+color:#FFFFFF;
+font-size:0.9rem;
 text-align:center;
-margin:-4px auto auto;
+margin-bottom:auto;
 }
 .footercopyright {
-font-family:Montserrat-LightItalic;
-font-size:0.80rem;
+font-family:Montserrat-ExtraLightItalic;
+color:#FFFFFF;
+font-size:0.8rem;
 text-align:center;
-margin:4px auto auto;
+font-weight:bold;
+margin-bottom:auto;
 }
 footer {
-margin-top:10px;
+margin-top:auto;
 margin-bottom:30px;
 }
 .bottomhr {
@@ -792,33 +788,29 @@ display:block;
 margin:auto;
 }
 .footertitle {
-font-family:ITCEDSCR;
-font-size:2.4rem;
+font-family:PARCHM;
+color:#FFFFFF;
+font-size:4.2rem;
 text-align:center;
-margin:auto;
-}
-.footerresearch {
-font-family:Montserrat-LightItalic;
-font-size:0.95rem;
-font-weight:bold;
-text-align:center;
-margin:-4px auto 6px;
+margin:-30px auto -28px;
 }
 .footeremail {
-font-family:Montserrat-LightItalic;
-font-size:0.95rem;
-font-weight:bold;
+font-family:Montserrat-ExtraLightItalic;
+color:#FFFFFF;
+font-size:1.1rem;
 text-align:center;
-margin:-4px auto auto;
+margin-bottom:auto;
 }
 .footercopyright {
-font-family:Montserrat-LightItalic;
-font-size:0.90rem;
+font-family:Montserrat-ExtraLightItalic;
+color:#FFFFFF;
+font-size:0.9rem;
 text-align:center;
-margin:4px auto auto;
+font-weight:bold;
+margin-bottom:auto;
 }
 footer {
-margin-top:10px;
+margin-top:auto;
 margin-bottom:30px;
 }
 .bottomhr {
@@ -1371,33 +1363,28 @@ display:block;
 margin:auto;
 }
 .footertitle {
-font-family:ITCEDSCR;
-font-size:2.4rem;
+font-family:PARCHM;
+color:#FFFFFF;
+font-size:4.2rem;
 text-align:center;
-margin:auto;
-}
-.footerresearch {
-font-family:Montserrat-LightItalic;
-font-size:0.95rem;
-font-weight:bold;
-text-align:center;
-margin:-4px auto 6px;
+margin:-30px auto -28px;
 }
 .footeremail {
-font-family:Montserrat-LightItalic;
-font-size:0.95rem;
-font-weight:bold;
+font-family:Montserrat-ExtraLightItalic;
+color:#FFFFFF;
+font-size:1.1rem;
 text-align:center;
-margin:-4px auto auto;
+margin-bottom:auto;
 }
 .footercopyright {
-font-family:Montserrat-LightItalic;
-font-size:0.90rem;
+font-family:Montserrat-ExtraLightItalic;
+color:#FFFFFF;
+font-size:1.0rem;
 text-align:center;
-margin:4px auto auto;
+font-weight:bold;
 }
 footer {
-margin-top:10px;
+margin-top:auto;
 margin-bottom:30px;
 }
 .bottomhr {
